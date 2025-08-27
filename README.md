@@ -335,7 +335,6 @@ HTTP_RETRIES = 2                  # Retry attempts for flaky feeds
 SEARCH_WINDOW_HOURS = 72          # Time window for articles
 ```
 
-## 🔄 Recent Improvements
 
 ### Performance & Coverage Optimizations
 - ✅ **Enhanced RSS Sources**: Increased from 5 to 8 feeds (60% improvement)
@@ -395,21 +394,6 @@ The 3-day limit for web search results ensures:
 4. **Accuracy**: Maintains up-to-date information
 5. **Focus**: Prevents older, potentially outdated content
 
-## 🎯 Coding Challenge Context
-
-This application was developed as part of the **Cozero Coding Challenge** to create an automated daily digest system for climate experts. The challenge requirements were:
-
-### ✅ **Completed Requirements:**
-1. **✅ Python Application**: Automated daily summaries of carbon accounting regulation news
-2. **✅ Easy Consumption**: Clean, structured output for climate experts
-3. **✅ AI Integration**: OpenAI GPT models for intelligent summarization
-4. **✅ Production-Ready Code**: Clean, modular, well-documented codebase
-5. **✅ Easy Setup**: Simple installation and configuration process
-
-### 📋 **Challenge Deliverables:**
-1. **✅ Code Repository**: Complete, runnable Python application
-2. **✅ Example Output**: Generated digests in multiple formats
-3. **✅ Easy Execution**: Simple CLI interface for anyone to run
 
 ## 🔮 Future Enhancements (With More Time)
 
