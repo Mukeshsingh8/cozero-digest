@@ -71,7 +71,7 @@ nano .env
 **Required Environment Variables:**
 ```bash
 # OpenAI Configuration (REQUIRED)
-OPENAI_API_KEY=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 (this can be used - not open source but have free credits which is being utilized only for summarization and digest creation) (my current system is not strong enough to host the LLM using Ollama)
+OPENAI_API_KEY=your_openai_api_key_here
 OPENAI_MODEL=gpt-4o-mini
 
 # Application Settings
